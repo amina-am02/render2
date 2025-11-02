@@ -1,0 +1,24 @@
+{
+  "name": "render2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amina-am02/render2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/amina-am02/render2/issues"
+  },
+  "homepage": "https://github.com/amina-am02/render2#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
